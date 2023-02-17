@@ -21,7 +21,7 @@ ChowTime, an OpenTable clone, is an application that allows users to reserve tab
   + Users have a private dashboard of other user's chirps
   + Users have a public profile of their own chirps
 
-### 6. Search Users (04/12, 1 day)
-  + Users can search for other users through text to see that user's profile
+### 6. Search Restaurants (04/12, 1 day)
+  + Users can search for restaurants through text to see that restaurant's profile. 
 
 ### 7. Production README (04/13, 0.5 days)
