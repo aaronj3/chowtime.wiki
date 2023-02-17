@@ -14,36 +14,42 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many chirps`
-+ `has_many likes`
++ `has_many reservations`
+
   
-## `chirps`
+## `restaurants`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `price_range`        | string    | not null, primary key          |
+| `name`               | string    | not null                       |
+| `neighborhood`       | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ index on `username, unique: true`
++ index on `[:user_id, :restaurant_id], unique: true`
 + `author_id` references `users`
-+ index on `author_id`
-+ `belongs_to author`
++ `has_many reservations`
   
-## `likes`
+## `reservations`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `restaurant_id`   | integer   | not null, indexed, foreign key |
+| `party_size`      | integer   | not null                       |   
+| `date`            | datetime  | not null                       | 
+| `time`            | datetime  | not null                       |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
-+ `belongs_to chirp`
++ `restaurant_id` references `restaurant`
++ index on `[:user_id, :restaurant_id], unique: true`
 + `belongs_to user`
++ `belongs_to restaurant`
+
 
 // We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
 
