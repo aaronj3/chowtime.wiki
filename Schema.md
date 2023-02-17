@@ -27,9 +27,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ index on `username, unique: true`
-+ index on `[:user_id, :restaurant_id], unique: true`
-+ `author_id` references `users`
++ index on `name, unique: true`
 + `has_many reservations`
   
 ## `reservations`
@@ -50,10 +48,21 @@
 + `belongs_to user`
 + `belongs_to restaurant`
 
+## `reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `restaurant_id`   | integer   | not null, indexed, foreign key |
+| `rating`          | integer   | not null                       |
+| `body`            | string    | not null                       |   
+| `date`            | datetime  | not null                       | 
+| `time`            | datetime  | not null                       |           
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
-
-
-
-
-
++ `user_id` references `users`  
++ `restaurant_id` references `restaurant`
++ index on `[:user_id, :restaurant_id], unique: true`
++ `belongs_to user`
++ `belongs_to restaurant`
