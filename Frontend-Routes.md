@@ -9,8 +9,7 @@
 
 `/user/:userId`
 + `Reservations`
-+ `Saved Restaurant`
-+ `Account Details`
++ `AccountDetails`
 
 `/index`
 + `SearchBar`
