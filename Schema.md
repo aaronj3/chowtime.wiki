@@ -4,7 +4,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `first_name`      | string    | not null, indexed, unique |
+| `last_name`       | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -15,6 +16,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reservations`
++ `has_many reviews`
 
   
 ## `restaurants`
@@ -36,10 +38,10 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
+| `date`            | string    | not null                       | 
+| `time`            | string    | not null                       | 
 | `restaurant_id`   | integer   | not null, indexed, foreign key |
-| `party_size`      | integer   | not null                       |   
-| `date`            | datetime  | not null                       | 
-| `time`            | datetime  | not null                       |           
+| `party_size`      | integer   | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -56,9 +58,7 @@
 | `author_id`       | integer   | not null, indexed, foreign key |
 | `restaurant_id`   | integer   | not null, indexed, foreign key |
 | `rating`          | integer   | not null                       |
-| `body`            | string    | not null                       |   
-| `date`            | datetime  | not null                       | 
-| `time`            | datetime  | not null                       |           
+| `body`            | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
