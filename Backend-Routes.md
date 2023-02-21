@@ -7,7 +7,7 @@
 
 
 ### users 
-`POST /api/users` - signs up a user and renders the home page
+`POST /api/users` - signs up a user, logs them in, and renders the home page
 
 `GET /api/users/:id` - shows the logged-in user's profile page
 
@@ -33,6 +33,13 @@
 
 
 ### reviews 
+`POST /api/restaurant/:restaurant_id/review` - allows a user to make a review for a restaurant
+
+`GET /api/review/:id` - shows details of a user's review
+
+`PATCH /api/review/:id` - allows the user to edit a review
+
+`DELETE /api/review/:id` - allows the user to delete a review
 
 
 
