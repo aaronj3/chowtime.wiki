@@ -10,9 +10,9 @@
 `GET `
 
 ### sessions
-`POST /api/user/:id/session ` - logs in the user and redirects them to their user profile 
+`POST /api/session ` - logs in the user and renders the home page 
 
-`DELETE /api/user/:id/session ` - logs out a user and renders the home page
+`DELETE /api/session ` - logs out a user and renders the home page
 
 
 ### reservations 
