@@ -22,7 +22,9 @@
 
 
 ### reservations 
-`POST /api/restaurant/:restaurant_id/reservation` - creates a new reservation for the logged-in user
+`POST /api/reservation` - creates a new reservation for the logged-in user
+
+`GET /api/reservations` - gets an index of all of a user's reservations
 
 `GET /api/reservation/:id` - shows details of a user's reservation
 
@@ -36,6 +38,8 @@
 `POST /api/restaurant/:restaurant_id/review` - allows a user to make a review for a restaurant
 
 `GET /api/review/:id` - shows details of a user's review
+
+`GET /api/reviews/` - shows all the reviews for a particular restaurant 
 
 `PATCH /api/review/:id` - allows the user to edit a review
 
