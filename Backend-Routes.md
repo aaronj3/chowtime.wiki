@@ -7,7 +7,13 @@
 
 
 ### users 
-`GET `
+`POST /api/users` - signs up a user and renders the home page
+
+`GET /api/users/:id` - shows the logged-in user's profile page
+
+`PATCH /api/users/:id` - allows the user to edit their profile
+
+
 
 ### sessions
 `POST /api/session ` - logs in the user and renders the home page 
