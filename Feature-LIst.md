@@ -11,10 +11,10 @@ ChowTime, an OpenTable clone, is an application that allows users to reserve tab
 
 ### 3. Reservations & Profile (3 days)
   + Logged in users can make reservations
-  + Users can view a list of reservations
+  + All users can view a list of reservations and reviews of each restaurant. 
   + Users have a private dashboard of their reservations and reviews. 
-  + Logged in users can create, update, and delete reservations
-  + Logged in users can delete their own reviews. 
+  + Logged in users can create, update, and delete their own reservations
+  + Logged in users can create, update, and delete their own reviews. 
 
 
 ### 4. Reviews (2 days)
