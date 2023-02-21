@@ -22,6 +22,14 @@
 
 
 ### reservations 
+`POST /api/restaurant/:restaurant_id/reservation` - creates a new reservation for the logged-in user
+
+`GET /api/reservation/:id` - shows details of a user's reservation
+
+`PATCH /api/reservation/:id` - allows the user to edit a reservation
+
+`DELETE /api/reservation/:id` - allows the user to delete a reservation
+
 
 
 ### reviews 
