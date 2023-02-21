@@ -1,1 +1,10 @@
-Welcome to the chowtime wiki!
+# Welcome to the chowtime wiki!
+
+Visit the live link to the app below:
+[Placeholder link](https://en.wikipedia.org/wiki/Lunada_Bay_Boys)
+
+## Design Documents
+
+* [Feature List](https://github.com/aaronj3/chowtime/wiki/Feature-LIst)
+
+* [Schema](https://github.com/aaronj3/chowtime/wiki/Schema)
