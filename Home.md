@@ -9,8 +9,8 @@ Visit the live link to the app below:
 
 * [Schema](https://github.com/aaronj3/chowtime/wiki/Schema)
 
-* [Sample State]
+* Sample State
 
-* [Frontend Routes] (https://github.com/aaronj3/chowtime/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/aaronj3/chowtime/wiki/Frontend-Routes)
 
-* [Backend Routes] (https://github.com/aaronj3/chowtime/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/aaronj3/chowtime/wiki/Backend-Routes)
