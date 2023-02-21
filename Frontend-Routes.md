@@ -25,13 +25,13 @@
 + `ReservationForm`
 + `Reviews`
 
-/restaurant/:restaurantId/reviews/new
+`/restaurant/:restaurantId/reviews/new`
 + `ReviewForm`
 
-/reviews/:reviewId/edit
+`/reviews/:reviewId/edit`
 + `ReviewForm`
 
-/reservation/:reservationId/edit
-+ 'ReservationForm'
+`/reservation/:reservationId/edit`
++ `ReservationForm`
 
 
