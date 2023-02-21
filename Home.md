@@ -8,3 +8,9 @@ Visit the live link to the app below:
 * [Feature List](https://github.com/aaronj3/chowtime/wiki/Feature-LIst)
 
 * [Schema](https://github.com/aaronj3/chowtime/wiki/Schema)
+
+* [Sample State]
+
+* [Frontend Routes] (https://github.com/aaronj3/chowtime/wiki/Frontend-Routes)
+
+* [Backend Routes] (https://github.com/aaronj3/chowtime/wiki/Backend-Routes)
