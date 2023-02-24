@@ -1,5 +1,3 @@
-
-
 {
     entities: {
 
@@ -33,6 +31,7 @@
                 createdAt: "2023-02-25T10:05:24.520Z"
             }
         },
+
         reviews: {
             2: {
                 id: 2,
@@ -43,14 +42,15 @@
                 createdAt: "2023-02-25T10:05:24.520Z"
             }
         },
+
         reservations: {
             7: {
                 id: 7,
                 userId: 19,
                 restaurantId: 20,
                 partySize: 4,
-                date: 2023/03/15,
-                time: 18:00
+                date: "2023/03/15",
+                time: "18:00"
             }
         },
 
