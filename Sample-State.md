@@ -1,5 +1,6 @@
 {
     entities: {
+
         users: { 
             1: {
                 id: 1,
@@ -9,9 +10,9 @@
                 restaurantIds: [2, 3], //list of restaurants owned by the user
                 reviews: [1, 2],
                 reservations: [5, 9]
-
             },
         },
+
         restaurants: {
             4: {
                 id: 4,
@@ -50,9 +51,11 @@
                 time: 18:00
             },
         },
+
     session: {
         currentUserId: 3,
     },
+
     errors: {
         login: ["Please fill out the required information"],
         reviewSubmit: ["Please fill in all fields"],
