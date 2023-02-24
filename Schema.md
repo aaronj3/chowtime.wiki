@@ -17,6 +17,7 @@
 + index on `session_token, unique: true`
 + `has_many reservations`
 + `has_many reviews`
++ `has_many restaurants`
 
   
 ## `restaurants`
@@ -27,10 +28,13 @@
 | `name`               | string    | not null                       |
 | `cuisine`            | string    | not null                       |
 | `neighborhood`       | string    | not null                       |
+| `owner_id`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + index on `name, unique: true`
++ `owner_id` references `users`
++ `belongs_to users`
 + `has_many reservations`
   
 ## `reservations`
