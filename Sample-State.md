@@ -1,6 +1,6 @@
 {
     entities: {
-        users: { // The current user can only see their own profile and not other users'.
+        users: { 
             1: {
                 id: 1,
                 email: "peter@domain.com",
