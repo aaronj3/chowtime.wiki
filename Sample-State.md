@@ -15,14 +15,12 @@
             4: {
                 id: 4,
                 name: "Altra Paradiso",
-                menu: "Candele Cacio e Pepe, Finocchio",
                 address: "234 Spring St, New York, NY 10013",
                 createdAt: "2023-02-24T15:11:40.430Z"
             },
             10: {
                 id: 10,
                 name: "M Grill",
-                menu: "AYCE",
                 address: "3832 Wilshire Blvd Suite 202, Los Angeles, CA 90010",
                 createdAt: "2023-02-25T10:05:24.520Z"
             }
