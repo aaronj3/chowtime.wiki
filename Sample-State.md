@@ -8,16 +8,12 @@
                 email: "peter@domain.com",
                 firstName: "Peter",
                 lastName: "Parker",
-                restaurantIds: [2, 3], //list of restaurants owned by the user
-                reviews: [1, 2],
-                reservations: [5, 9]
             }
         },
 
         restaurants: {
             4: {
                 id: 4,
-                ownerId: 1,
                 name: "Altra Paradiso",
                 menu: "Candele Cacio e Pepe, Finocchio",
                 address: "234 Spring St, New York, NY 10013",
@@ -25,7 +21,6 @@
             },
             10: {
                 id: 10,
-                ownerId: 2,
                 name: "M Grill",
                 menu: "AYCE",
                 address: "3832 Wilshire Blvd Suite 202, Los Angeles, CA 90010",
