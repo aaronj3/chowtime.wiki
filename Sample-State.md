@@ -12,7 +12,7 @@
                 restaurantIds: [2, 3], //list of restaurants owned by the user
                 reviews: [1, 2],
                 reservations: [5, 9]
-            },
+            }
         },
 
         restaurants: {
@@ -31,7 +31,7 @@
                 menu: "AYCE",
                 address: "3832 Wilshire Blvd Suite 202, Los Angeles, CA 90010",
                 createdAt: "2023-02-25T10:05:24.520Z"
-            },
+            }
         },
         reviews: {
             2: {
@@ -41,7 +41,7 @@
                 authorId: 1,
                 restaurantId: 4,
                 createdAt: "2023-02-25T10:05:24.520Z"
-            },
+            }
         },
         reservations: {
             7: {
@@ -51,11 +51,11 @@
                 partySize: 4,
                 date: 2023/03/15,
                 time: 18:00
-            },
+            }
         },
 
     session: {
-        currentUserId: 3,
+        currentUserId: 3
     },
 
     errors: {
