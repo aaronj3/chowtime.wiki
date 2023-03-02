@@ -24,8 +24,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `price_range`        | string    | not null, primary key          |
 | `name`               | string    | not null                       |
+| `price_range`        | string    | not null                       |
 | `cuisine`            | string    | not null                       |
 | `neighborhood`       | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
