@@ -24,15 +24,16 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `name`               | string    | not null                       |
+| `name`               | string    | not null, unique               |
 | `price_range`        | string    | not null                       |
 | `cuisine`            | string    | not null                       |
+| `address`            | string    | not null, unique               |
 | `neighborhood`       | string    | not null                       |
+| `menu`.              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + index on `name, unique: true`
-+ `belongs_to users`
 + `has_many reservations`
   
 ## `reservations`
